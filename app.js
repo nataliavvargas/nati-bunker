@@ -1,5 +1,3 @@
-
-App · JS
 // ================================
 // NATI BUNKER — LA MATRIZ
 // app.js — estado real + localStorage
